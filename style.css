@@ -1,8 +1,9 @@
 body{
-    background-color: azure;
+    background-color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
+    margin-top: 0.5%;
 }
 
 .header{
@@ -22,4 +23,27 @@ body{
 }
 .headeright{
     list-style: none;
+}
+
+.container{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5%;
+}
+
+.left{
+    background-color: black;
+    height: 480px;
+    width: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    width: 900px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
